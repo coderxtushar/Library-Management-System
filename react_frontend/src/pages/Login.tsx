@@ -57,7 +57,7 @@ export default function Login() {
                     value={username} 
                     onChange={(e) => setUsername(e.target.value)} 
                     placeholder="Enter system alias..." 
-                    className="pl-12 py-4 bg-slate-50 border-slate-100 font-normal focus:bg-white focus:shadow-lg focus:shadow-indigo-500/5 transition-all text-sm w-full rounded-2xl outline-none border transition-all"
+                    className="!pl-16 py-4 bg-slate-50 border-slate-100 font-normal focus:bg-white focus:shadow-lg focus:shadow-indigo-500/5 transition-all text-sm w-full rounded-2xl outline-none border transition-all"
                     required 
                   />
                 </div>
@@ -72,7 +72,7 @@ export default function Login() {
                     value={password} 
                     onChange={(e) => setPassword(e.target.value)} 
                     placeholder="Enter security key..." 
-                    className="pl-12 py-4 bg-slate-50 border-slate-100 font-normal focus:bg-white focus:shadow-lg focus:shadow-indigo-500/5 transition-all text-sm w-full rounded-2xl outline-none border transition-all"
+                    className="!pl-16 py-4 bg-slate-50 border-slate-100 font-normal focus:bg-white focus:shadow-lg focus:shadow-indigo-500/5 transition-all text-sm w-full rounded-2xl outline-none border transition-all"
                     required 
                   />
                 </div>

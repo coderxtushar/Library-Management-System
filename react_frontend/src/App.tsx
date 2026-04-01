@@ -11,6 +11,7 @@ import ManageUsers from './pages/admin/ManageUsers';
 import Dashboard from './pages/user/Dashboard';
 import IssueBook from './pages/user/IssueBook';
 import ReturnBook from './pages/user/ReturnBook';
+import PayFine from './pages/user/PayFine';
 import UpdateMembership from './pages/user/UpdateMembership';
 import AddMembership from './pages/user/AddMembership';
 import type { JSX } from 'react';
@@ -39,6 +40,7 @@ function AppRoutes() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/issue" element={<IssueBook />} />
         <Route path="/return" element={<ReturnBook />} />
+        <Route path="/pay-fine" element={<PayFine />} />
         <Route path="/add-membership" element={<AddMembership />} />
         <Route path="/membership" element={<UpdateMembership />} />
       </Route>

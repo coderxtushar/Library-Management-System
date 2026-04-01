@@ -112,7 +112,7 @@ export default function UpdateMembership() {
                     value={membershipNumber} 
                     onChange={e => setMembershipNumber(e.target.value)} 
                     placeholder="Enter your mandatory membership number..." 
-                    className="w-full pl-12 py-4 bg-slate-50 border-0 font-semibold rounded-[20px] focus:ring-2 focus:ring-indigo-500 text-slate-900 placeholder:font-normal placeholder:text-sm" 
+                    className="w-full !pl-14 py-4 bg-slate-50 border-0 font-semibold rounded-[20px] focus:ring-2 focus:ring-indigo-500 text-slate-900 placeholder:font-normal placeholder:text-sm" 
                   />
                 </div>
                 <button type="submit" disabled={loading} className="btn-primary py-4 px-8 min-w-[120px] shadow-lg shadow-indigo-600/20 text-xs font-bold uppercase tracking-widest disabled:opacity-50">

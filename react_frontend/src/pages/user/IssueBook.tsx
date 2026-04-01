@@ -117,7 +117,7 @@ export default function IssueBook() {
                 type="text" 
                 value={search} 
                 onChange={(e) => setSearch(e.target.value)} 
-                className="pl-12 py-3.5 bg-slate-50/50 border-slate-200 font-normal focus:bg-white transition-all shadow-sm focus:shadow-md" 
+                className="!pl-14 py-3.5 bg-slate-50/50 border-slate-200 font-normal focus:bg-white transition-all shadow-sm focus:shadow-md" 
                 placeholder="Search by title or author name..." 
               />
             </div>

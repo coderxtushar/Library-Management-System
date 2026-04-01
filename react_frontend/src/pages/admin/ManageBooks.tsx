@@ -153,7 +153,7 @@ export default function ManageBooks() {
           <div className="bg-slate-50/50 p-6 border-b border-slate-100 flex flex-col md:flex-row gap-4 items-center justify-between">
             <div className="relative flex-1 max-w-md w-full">
               <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
-              <input type="text" placeholder="Search by book name..." className="pl-11 bg-white font-normal" />
+              <input type="text" placeholder="Search by book name..." className="!pl-14 bg-white font-normal" />
             </div>
             <p className="text-xs font-semibold text-slate-400 uppercase tracking-widest">Records found: {books.length}</p>
           </div>

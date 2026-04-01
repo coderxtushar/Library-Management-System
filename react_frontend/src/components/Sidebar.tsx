@@ -9,11 +9,14 @@ export default function Sidebar() {
   if (!user) return null;
 
   const isAdmin = user.role === 'admin';
-  const isActive = (path: string) => location.pathname.startsWith(path);
+  const isActive = (paths: string | string[]) => 
+    Array.isArray(paths) 
+      ? paths.some(p => location.pathname.startsWith(p))
+      : location.pathname.startsWith(paths);
   
-  const linkClass = (path: string) => 
+  const linkClass = (paths: string | string[]) => 
     `group flex items-center space-x-3 px-4 py-3 rounded-xl transition-all duration-200 ${
-      isActive(path) 
+      isActive(paths) 
         ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/20 active:shadow-none' 
         : 'hover:bg-slate-100/80 text-slate-500 hover:text-slate-900'
     }`;
@@ -81,8 +84,8 @@ export default function Sidebar() {
               <Activity size={20} className={isActive('/issue') ? 'text-white' : 'text-slate-400 group-hover:text-slate-900'} />
               <span className="font-medium text-sm">Issue Book</span>
             </Link>
-            <Link to="/return" className={linkClass('/return')}>
-              <Activity size={20} className={isActive('/return') ? 'text-white' : 'text-slate-400 group-hover:text-slate-900'} />
+            <Link to="/return" className={linkClass(['/return', '/pay-fine'])}>
+              <Activity size={20} className={isActive(['/return', '/pay-fine']) ? 'text-white' : 'text-slate-400 group-hover:text-slate-900'} />
               <span className="font-medium text-sm">Return Book</span>
             </Link>
             <Link to="/add-membership" className={linkClass('/add-membership')}>

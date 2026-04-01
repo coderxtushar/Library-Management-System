@@ -200,7 +200,7 @@ export default function ManageUsers() {
                 <div className="flex gap-4">
                   <div className="relative flex-1">
                     <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
-                    <input type="text" value={updateMemNumber} onChange={e => setUpdateMemNumber(e.target.value)} className="pl-12 py-3.5 bg-slate-50 border-0 font-normal" placeholder="System ID (MEM-XXXXXX)" />
+                    <input type="text" value={updateMemNumber} onChange={e => setUpdateMemNumber(e.target.value)} className="!pl-14 py-3.5 bg-slate-50 border-0 font-normal" placeholder="System ID (MEM-XXXXXX)" />
                   </div>
                   <button onClick={handleFetchMembership} className="px-6 py-3.5 bg-slate-900 text-white font-semibold text-[10px] uppercase tracking-widest rounded-2xl hover:bg-black transition-all">Lookup</button>
                 </div>
