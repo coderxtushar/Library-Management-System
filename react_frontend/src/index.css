@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --primary-slate: #1e293b;
+  --secondary-slate: #334155;
+  --indigo-accent: #4f46e5;
+  --indigo-hover: #4338ca;
+  --emerald-success: #10b981;
+  --rose-danger: #f43f5e;
+  --amber-warning: #f59e0b;
+  --bg-main: #f8fafc;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-main);
+  color: var(--primary-slate);
+  font-weight: 400;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-slate-900 font-semibold tracking-tight;
+  }
+}
+
+
+.card-minimal {
+  @apply bg-white rounded-xl border border-slate-200 shadow-sm transition-all duration-200;
+}
+
+.card-minimal:hover {
+  @apply shadow-md border-slate-300;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 shadow-sm active:scale-95 transition-all;
+}
+
+.table-minimal {
+  @apply min-w-full divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200;
+}
+
+.table-header {
+  @apply bg-slate-50 text-slate-600 text-xs font-bold uppercase tracking-wider px-6 py-4;
+}
+
+.table-cell {
+  @apply px-6 py-4 whitespace-nowrap text-sm text-slate-700;
+}
+
+input, select, textarea {
+  @apply w-full px-4 py-2 bg-white border border-slate-200 rounded-lg shadow-sm focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all outline-none;
+}
